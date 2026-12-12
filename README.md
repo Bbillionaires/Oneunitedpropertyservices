@@ -49,7 +49,7 @@ Content lives in `src/data/`, separate from components:
 
 Nothing below was invented. Every missing fact is shown on the site with a visible “Placeholder” or “TBD” tag, and none of it goes into structured data.
 
-- **Phone, email, business address, office hours:** `src/data/site.ts`. Set `value`, add an `href` (`tel:` / `mailto:`), and set `placeholder: false`. Phone and email are then added to the schema.org data automatically.
+- **Business address and office hours:** `src/data/site.ts`. Set `value` and `placeholder: false`. (Phone and email are filled in and appear in the schema.org data.)
 - **Social profiles:** `site.social` in `src/data/site.ts`.
 - **Company story:** the placeholder block on `/about/` (`src/pages/about.astro`).
 - **Photography:** the site uses **real One United photos only** (`src/assets/projects/`). There is no stock photography. Services and property types without a real photo are listed with an icon instead. To add a photo to a service, import it in `src/data/services.ts` and set `image` / `imageAlt`.

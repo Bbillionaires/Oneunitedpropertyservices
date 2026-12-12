@@ -27,7 +27,7 @@ export const site = {
   primaryMarket: 'Jacksonville & Northeast Florida',
 
   contact: {
-    phone: { label: 'Phone', value: 'Phone number coming soon', placeholder: true },
+    phone: { label: 'Phone', value: '904-834-1113', href: 'tel:+19048341113', placeholder: false },
     email: {
       label: 'Email',
       value: 'solutions@oneunitedpropertyservices.com',
